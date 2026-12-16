@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            app:title="电源控制" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="⚠ 以下操作会立即影响目标设备,请谨慎使用。"
+                android:textColor="#C62828"
+                android:textSize="13sp" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                app:cardCornerRadius="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="14dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="电源操作"
+                        android:textStyle="bold"
+                        android:textSize="15sp" />
+
+                    <Button
+                        android:id="@+id/btnReboot"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="重启 (reboot)" />
+
+                    <Button
+                        android:id="@+id/btnRecovery"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="重启到 Recovery" />
+
+                    <Button
+                        android:id="@+id/btnBootloader"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="重启到 Bootloader" />
+
+                    <Button
+                        android:id="@+id/btnFastboot"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="重启到 Fastbootd (用户空间)" />
+
+                    <Button
+                        android:id="@+id/btnShutdown"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="关机 (reboot -p)" />
+
+                    <Button
+                        android:id="@+id/btnSleep"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="息屏 / 唤醒 (KEYCODE_POWER)" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="20dp"
+                app:cardCornerRadius="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="14dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="保持唤醒 (svc power stayon)"
+                        android:textStyle="bold"
+                        android:textSize="15sp" />
+
+                    <LinearLayout
+                        android:id="@+id/stayonRow"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:orientation="horizontal" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:textSize="12sp"
+                        android:textColor="?android:attr/textColorSecondary"
+                        android:text="充电/连接时保持屏幕常亮,调试时很实用。" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
+

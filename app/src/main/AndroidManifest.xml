@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_app"
+        android:roundIcon="@mipmap/ic_app_round"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:usesCleartextTraffic="true"
+        android:theme="@style/Theme.AdbPad">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".ui.AppsActivity" android:exported="false" />
+        <activity android:name=".ui.ShellActivity" android:exported="false" />
+        <activity android:name=".ui.PairActivity" android:exported="false" />
+        <activity android:name=".ui.SystemInfoActivity" android:exported="false" />
+        <activity android:name=".ui.AppDetailActivity" android:exported="false" />
+        <activity android:name=".ui.FilesActivity" android:exported="false" />
+        <activity android:name=".ui.ScreenshotActivity" android:exported="false" />
+        <activity android:name=".ui.InputActivity" android:exported="false" />
+        <activity android:name=".ui.PowerActivity" android:exported="false" />
+        <activity android:name=".ui.DisplayActivity" android:exported="false" />
+        <activity android:name=".ui.LogcatActivity" android:exported="false" />
+        <activity android:name=".ui.GenericTextActivity" android:exported="false" />
+    </application>
+</manifest>

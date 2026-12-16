@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#00696D</color>
+    <color name="badge_bg">#B9DEDF</color>
+    <color name="badge_text">#00494C</color>
+    <color name="sys_badge">#FFE082</color>
+    <color name="term_bg">#141819</color>
+    <color name="term_text">#CDE8D8</color>
+</resources>
