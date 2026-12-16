@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 应用图标(API 21-25 回退):青色圆形 + 白色终端箭头;26+ 使用 mipmap-anydpi-v26/ic_app 自适应图标 -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@color/ic_launcher_background" />
+            <size android:width="48dp" android:height="48dp" />
+        </shape>
+    </item>
+    <item
+        android:top="10dp"
+        android:left="11dp"
+        android:right="11dp"
+        android:bottom="10dp">
+        <vector
+            android:width="26dp"
+            android:height="26dp"
+            android:viewportWidth="24"
+            android:viewportHeight="24">
+            <path
+                android:fillColor="#FFFFFFFF"
+                android:pathData="M4.5,3.5 L13.5,12 L4.5,20.5 L4.5,15.2 L8.6,12 L4.5,8.8 Z" />
+            <path
+                android:fillColor="#FFFFFFFF"
+                android:pathData="M14,15.2 h6 v2.6 h-6 z" />
+        </vector>
+    </item>
+</layer-list>
