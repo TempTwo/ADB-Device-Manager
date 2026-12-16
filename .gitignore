@@ -1,0 +1,14 @@
+# Android / Gradle
+*.iml
+.gradle/
+build/
+/local.properties
+.idea/
+.DS_Store
+/captures
+.externalNativeBuild
+.cxx
+/app/build
+
+# 构建时由 debug.keystore.b64 解码生成,不入库
+/app/debug.keystore
