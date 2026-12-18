@@ -1,5 +1,5 @@
 # ADB 设备管家 (ADBPad)
-
+https://drive.google.com/file/d/1BtfZGX0x2UIOezorDfUTK50l1QoOO7yW/view
 在手机/平板上通过 WiFi ADB 管理同一局域网内的其他安卓设备:查看设备信息、管理应用(安装/更新/卸载/停用等)、文件传输、截屏、遥控、日志等。最低支持 **Android 5.0 (API 21)**。
 
 ## 功能
